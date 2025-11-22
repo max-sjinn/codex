@@ -1,0 +1,13 @@
+# Dependency directories
+node_modules/
+venv/
+.env
+.env.*
+*.pyc
+__pycache__/
+.DS_Store
+.idea/
+.vscode/
+dist/
+build/
+coverage/
